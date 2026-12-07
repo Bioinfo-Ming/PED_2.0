@@ -7,6 +7,9 @@ Statistics of experimentally validated RNA editing factors.
 ### Editing_Factor_Traits.py & Trait_Factor_Counts.R
 Statistics of experimentally validated RNA editing factors across various plant traits.
 
+### Edited_Genes.R
+Statistics of experimentally validated RNA editing factors across edited genes.
+
 ### Computationally_Identified_Editing_Factors.R
 Statistics of computationally identified RNA editing factors.
 
