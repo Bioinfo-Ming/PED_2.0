@@ -15,3 +15,9 @@ Statistics of computationally identified RNA editing factors.
 
 ### Gene_Expression_Biological_Context.R
 Statistics of multiple-context expression matrices for genes containing RNA editing factor hallmark domains.
+
+### Editing_Factor_Species_Family_Expression.py & PPR_MORF_ORRM_OZ_Expression.R & MORF9_Homolog_Expression.py & MORF9_Homolog_Expression_Heatmap.R
+Case study in the PED 2.0.
+
+### EFDetector.py
+EFDetector
