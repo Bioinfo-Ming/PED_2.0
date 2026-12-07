@@ -20,4 +20,4 @@ Statistics of multiple-context expression matrices for genes containing RNA edit
 Case study in the PED 2.0.
 
 ### EFDetector.py
-EFDetector
+The code of EFDetector.
